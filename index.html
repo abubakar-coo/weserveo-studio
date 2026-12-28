@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en" class="pale">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>WeServeo — Websites, business software &amp; AI automation</title>
+  <meta name="description" content="A software studio in Faisalabad, Pakistan. Explore our custom business software, websites, AI assistants and mobile apps. Talk to WeServeo on WhatsApp.">
+  <meta property="og:title" content="WeServeo — Software studio in Faisalabad">
+  <meta property="og:description" content="Explore websites, mobile apps and custom software from WeServeo.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://weserveo-studio.vercel.app/">
+  <meta property="og:image" content="https://weserveo-studio.vercel.app/assets/studio-cover.jpg">
+  <meta name="theme-color" content="#b6c6d8">
+  <link rel="icon" href="mark.svg">
+  <link rel="preload" href="assets/fonts/dm.woff2" as="font" crossorigin type="font/woff2">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="tour.css?v=4">
+  <link rel="stylesheet" href="finish.css?v=4">
+  <script defer src="studio.js?v=4"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <symbol id="mark" viewBox="0 0 50 38"><path fill="currentColor" stroke="none" d="M0 6.4h9.7l6.6 18.2L11.6 37zM14.3 6.4h9.8l6.6 18.2L26 37zM26 3h9.8l-9.3 24.7-4.8-12.9zM40.7 0H50L37 34.5l-4.8-12.9z"/></symbol>
+ <symbol id="ne" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6M6 6h12v12"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M3.5 12h17m-7-7 7 7-7 7"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+ <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6.8 4.6c0-1.1 1-1.6 1.9-1.1L21 11c.8.5.8 1.5 0 2L8.7 20.5c-.9.5-1.9 0-1.9-1.1z"/></symbol>
+ <symbol id="dismiss" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24"><path stroke-width="1.7" d="M3.8 17.2A9.8 9.8 0 1 1 7 20.4L2 22z"/><path fill="currentColor" stroke="none" d="M8.3 6.6h.8c.3 0 .4.1.6.6l1 2.3c.1.3 0 .5-.1.7l-.8 1c-.2.2-.2.4 0 .7 1 1.5 2 2.3 3.5 2.9.3.2.5.1.6-.1l1.2-1.4c.2-.2.4-.2.7-.1l2.3 1.1c.3.2.3.3.3.6 0 1.7-1.4 2.7-3 2.8-1.1.1-2.9-.7-4.3-1.6-2.5-1.5-4.8-4.6-4.8-6.6 0-1.6 1-2.9 2-2.9"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s8-8 8-13a8 8 0 1 0-16 0c0 5 8 13 8 13z"/><circle cx="12" cy="9" r="2.8"/></symbol>
+</defs>
+</svg>
+<div class="stage" aria-hidden="true">
+  <div id="still"></div>
+  <canvas id="world"></canvas><div class="tint"></div>
+</div>
+<header>
+  <div class="identity">
+   <a href="#home" class="brand" data-step="0" aria-label="WeServeo home">WeServeo<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0V24M0 12H24M3.5 3.5l17 17m0-17-17 17"/></svg></a>
+   <span>Software studio<br>Faisalabad, PK</span>
+  </div>
+  <nav aria-label="Studio links"><button data-open="work">Portfolio</button><button data-open="services">Services</button><button data-open="studio">Studio</button></nav>
+  <div class="right-nav"><button class="talk" data-open="contact">Get in touch <svg><use href="#ne"/></svg></button>
+   <button class="menu" data-open="menu" aria-label="Open menu"><span></span><span></span></button></div>
+</header>
+<main aria-label="WeServeo tour">
+ <section class="frame home shown" id="home" aria-label="WeServeo">
+  <h1 class="sr">WeServeo. Websites, business software, AI and mobile apps from Faisalabad.</h1>
+  <span class="small-sign">Software studio &nbsp; / &nbsp; Faisalabad, PK</span>
+  <svg id="links" aria-hidden="true"></svg>
+  <div id="hotspots">
+   <button class="tag one" data-step="1"><span><b>01</b> Websites</span><i></i></button>
+   <button class="tag two" data-step="2"><span><b>02</b> Systems</span><i></i></button>
+   <button class="tag three" data-step="3"><span><b>03</b> Atlas AI</span><i></i></button>
+   <button class="tag four" data-step="4"><span><b>04</b> Mobile</span><i></i></button>
+  </div>
+  <button id="enter" aria-label="Enter the studio" data-step="1"></button>
+ </section>
+ <section class="frame chapter" id="web" inert aria-label="Web design">
+  <div class="intro">01 &nbsp; / &nbsp; Design &amp; development</div>
+  <h2>Websites</h2>
+  <p>Show your work, take a booking or sell a product. We design around what your visitors came to do.</p>
+  <div class="actions"><button class="primary" data-open="work" data-filter="Websites">View websites <svg><use href="#arrow"/></svg></button><button class="ghost" data-enquire="web">Get a quote <svg><use href="#ne"/></svg></button></div>
+ </section>
+ <section class="frame chapter reverse" id="software" inert aria-label="Custom software">
+  <div class="intro">02 &nbsp; / &nbsp; CRM &amp; dashboards</div>
+  <h2>Business <br>software</h2>
+  <p>Who’s waiting for a quote? Which job has a balance? See both in one dashboard.</p>
+  <div class="actions"><button class="primary" data-open="work" data-filter="Systems">Explore systems <svg><use href="#arrow"/></svg></button><button class="ghost" data-enquire="crm">Discuss a CRM <svg><use href="#ne"/></svg></button></div>
+ </section>
+ <section class="frame chapter" id="atlas" inert aria-label="Atlas AI assistant">
+  <div class="intro">03 &nbsp; / &nbsp; AI automation</div>
+  <h2>Atlas</h2>
+  <p><em>“Free for a call tomorrow?”</em> <span>Atlas replies in Urdu or English and sends you the caller’s details.</span></p>
+  <div class="actions"><button class="primary" data-open="atlas">Try a conversation <svg><use href="#arrow"/></svg></button><button class="ghost" data-enquire="atlas">Enquire <svg><use href="#ne"/></svg></button></div>
+ </section>
+ <section class="frame chapter reverse" id="apps" inert aria-label="Mobile apps">
+  <div class="intro">04 &nbsp; / &nbsp; iOS &amp; Android</div>
+  <h2>Mobile <br>apps</h2>
+  <p>Size a duct on site or plan your day with a voice note. We build apps for work on the move.</p>
+  <div class="actions"><button class="primary" data-open="work" data-filter="Apps">See the apps <svg><use href="#arrow"/></svg></button><button class="ghost" data-enquire="apps">Talk to us <svg><use href="#ne"/></svg></button></div>
+ </section>
+ <section class="frame chapter" id="contact" inert aria-label="Contact WeServeo">
+  <div class="intro">05 &nbsp; / &nbsp; Our studio in Pakistan</div>
+  <h2>Faisalabad</h2>
+  <p>We’re at Sitara Techno Park. Message Abubakar to arrange a call or a visit to the studio.</p>
+  <div class="actions"><a class="primary" href="https://wa.me/923211402216?text=WeServeo%20project%20enquiry" target="_blank" rel="noopener">WhatsApp <svg><use href="#ne"/></svg></a><button class="ghost" data-open="contact">Contact details <svg><use href="#arrow"/></svg></button></div>
+ </section>
+<footer id="directory" class="frame directory" aria-label="Studio directory" inert>
+ <div class="dir-content">
+  <button class="signoff" data-open="contact">Let’s talk<svg><use href="#ne"/></svg></button>
+  <div class="dir-grid">
+   <div><h3>Get in touch</h3><a href="mailto:contact@weserveo.com">contact@weserveo.com</a><a href="https://wa.me/923211402216" target="_blank" rel="noopener">+92 321 1402216 <svg><use href="#wa"/></svg></a></div>
+   <div><h3>Visit by appointment</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Sitara+Techno+Park+Faisalabad+Pakistan" target="_blank" rel="noopener">Sitara Techno Park <svg><use href="#ne"/></svg><br>Faisalabad, Pakistan</a><button data-enquire="visit">Arrange a visit <svg><use href="#arrow"/></svg></button></div>
+   <div><h3>Explore</h3><button data-open="work">Portfolio</button><button data-open="services">Services</button><button data-open="studio">Studio</button></div>
+   <div><h3>Follow</h3><a href="https://www.instagram.com/we_serveo/" target="_blank" rel="noopener">Instagram <svg><use href="#ne"/></svg></a><a href="https://www.linkedin.com/company/we-serveo/" target="_blank" rel="noopener">LinkedIn <svg><use href="#ne"/></svg></a><a href="https://www.facebook.com/profile.php?id=61579975916495" target="_blank" rel="noopener">Facebook <svg><use href="#ne"/></svg></a></div>
+  </div>
+  <div class="dir-credit"><span>© <span id="year"></span> WeServeo</span><div class="policy-links"><a href="/privacy-policy">Privacy</a><a href="/terms-of-service">Terms</a><a href="/faq">FAQ</a></div><span>Faisalabad &nbsp; <time data-fsd></time> PKT</span></div>
+ </div>
+</footer>
+<button id="inspect" hidden aria-label="Open exhibit"><span><svg><use href="#ne"/></svg></span></button>
+</main>
+<div id="progress"><span id="current">01</span><div class="steps" role="navigation" aria-label="Go to section"></div><span>07</span></div>
+<footer class="controls">
+ <button id="audio" class="sound" aria-pressed="false" aria-label="Toggle wind sound"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>Sound off</span></button>
+ <button id="next"><span class="chevrons"><svg><use href="#down"/></svg></span><span>Scroll to enter</span></button>
+ <button class="zone" data-open="contact" aria-label="Jump to contact in Faisalabad"><i></i><span>FSD</span>&nbsp; <time></time> &nbsp;PKT</button>
+</footer>
+<div class="opening" aria-hidden="true"><span>WeServeo</span><div></div></div>
+<div class="distance" aria-hidden="true"></div>
+<dialog id="sheet" aria-label="WeServeo details">
+  <div class="sheetbody">
+    <div class="sheetnav"><button id="back" aria-label="Go back"><svg><use href="#arrow"/></svg> Back</button><span class="sheetbrand">WeServeo</span><button id="close" aria-label="Close"><svg><use href="#dismiss"/></svg></button></div>
+    <div id="content"></div>
+  </div>
+</dialog>
+<noscript><div class="basic">Solar CRM · Ordering websites · AI automation · Mobile apps<br><a href="https://wa.me/923211402216">WhatsApp +92 321 1402216</a> · Sitara Techno Park, Faisalabad</div></noscript>
+</body></html>
