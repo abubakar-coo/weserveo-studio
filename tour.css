@@ -325,7 +325,7 @@ dialog#sheet::backdrop{background:#c6d6e8a8;backdrop-filter:blur(9px)}
 #sheet .lbx-x{position:absolute;top:clamp(14px,2.4vh,26px);right:clamp(14px,2.4vw,30px);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:none;color:#0a182b;border:1px solid #0a182b63;transition:color .22s ease,border-color .22s ease}
 #sheet .lbx-x:hover{color:var(--signal);border-color:currentColor}
 #sheet .lbx-cta{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px}
-#sheet .lbx .lbx-cta .lbx-link{min-height:52px;min-width:232px;display:inline-flex;align-items:center;justify-content:space-between;gap:42px;padding:0 20px;white-space:nowrap;font-size:15px;font-weight:540;letter-spacing:-.02em;color:#fff;background:#0a182b;border:1px solid #0a182b;border-radius:2px;text-decoration:none;cursor:pointer;box-shadow:0 14px 30px #0a182b2e;transition:background .22s ease,color .22s ease}
+#sheet .lbx .lbx-cta .lbx-link{min-height:52px;min-width:232px;display:inline-flex;align-items:center;justify-content:space-between;gap:42px;padding:0 20px;white-space:nowrap;font-size:15px;font-weight:540;letter-spacing:-.02em;color:#fff;background:#0a182b;border:1px solid #0a182b;border-radius:10px;text-decoration:none;cursor:pointer;box-shadow:0 14px 30px #0a182b2e;transition:background .22s ease,color .22s ease}
 #sheet .lbx .lbx-cta .lbx-link svg{width:16px;height:16px;color:var(--signal);transition:transform .3s}
 #sheet .lbx .lbx-cta .lbx-link:hover{background:#15283f}
 #sheet .lbx .lbx-cta .lbx-link:hover svg{transform:translate(.15em,-.15em)}
