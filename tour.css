@@ -324,10 +324,13 @@ dialog#sheet::backdrop{background:#c6d6e8a8;backdrop-filter:blur(9px)}
 #sheet .lbx .pframe.big{width:min(70vw,34vh);cursor:zoom-out}
 #sheet .lbx-x{position:absolute;top:clamp(14px,2.4vh,26px);right:clamp(14px,2.4vw,30px);width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:none;color:#0a182b;border:1px solid #0a182b63;transition:color .22s ease,border-color .22s ease}
 #sheet .lbx-x:hover{color:var(--signal);border-color:currentColor}
-#sheet .lbx-cta{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px clamp(20px,2.2vw,54px)}
-#sheet .lbx-link{min-height:46px;display:inline-flex;align-items:center;gap:1.3em;white-space:nowrap;font-size:clamp(15px,1.12vw,21px);font-weight:530;letter-spacing:-.023em;color:#0a182b;background:none;border:0;border-bottom:1px solid currentColor;padding:0;text-decoration:none;cursor:pointer;transition:color .22s ease}
-#sheet .lbx-link:hover{color:var(--signal)}
-#sheet .lbx-link svg{transition:transform .3s}
-#sheet .lbx-link:hover svg{transform:translate(.15em,-.15em)}
+#sheet .lbx-cta{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px}
+#sheet .lbx .lbx-cta .lbx-link{min-height:52px;min-width:232px;display:inline-flex;align-items:center;justify-content:space-between;gap:42px;padding:0 20px;white-space:nowrap;font-size:15px;font-weight:540;letter-spacing:-.02em;color:#fff;background:#0a182b;border:1px solid #0a182b;border-radius:2px;text-decoration:none;cursor:pointer;box-shadow:0 14px 30px #0a182b2e;transition:background .22s ease,color .22s ease}
+#sheet .lbx .lbx-cta .lbx-link svg{width:16px;height:16px;color:var(--signal);transition:transform .3s}
+#sheet .lbx .lbx-cta .lbx-link:hover{background:#15283f}
+#sheet .lbx .lbx-cta .lbx-link:hover svg{transform:translate(.15em,-.15em)}
+#sheet .lbx .lbx-cta .lbx-c{color:#0a182b;background:#f6f9fcf2;border-color:#0a182b26}
+#sheet .lbx .lbx-cta .lbx-c:hover{background:#fff;color:#0a182b}
+#sheet .lbx:focus,#sheet .lbx-x:focus:not(:focus-visible){outline:none}
 @media (max-width:700px){#sheet .lbx{justify-content:flex-start;padding-top:76px}#sheet .lbx-row{flex-direction:column;justify-content:flex-start;overflow-y:auto;flex:1;padding-bottom:10px}#sheet .lbx .laptop,#sheet .lbx .laptop:first-child{width:90vw}#sheet .lbx.lbx-ph .lbx-row{flex-direction:row;overflow-x:auto;overflow-y:hidden;align-items:center;justify-content:flex-start;scroll-snap-type:x mandatory}#sheet .lbx .pframe{width:58vw;scroll-snap-align:center}}
-#sheet .lbx .lbx-cta .lbx-link{color:#0a182b}#sheet .lbx .lbx-cta .lbx-link:hover{color:var(--signal)}
+
