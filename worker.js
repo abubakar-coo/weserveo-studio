@@ -1,22 +1,25 @@
 // Serves the static site and applies the same rewrites as vercel.json.
 const STUDIO = new Set(["/portfolio", "/work", "/about", "/services", "/studio",
   "/contact", "/get-in-touch", "/solar", "/atlas", "/bakery"]);
-const RESOURCES = new Set(["/privacy-policy", "/terms-of-service", "/workplace-policy",
-  "/offers/zero-dollar-website", "/ai-growth-audit", "/faq"]);
+const PAGES = new Set(["/privacy-policy", "/terms-of-service", "/faq"]);
+// Pages of the old site that no longer exist: send visitors to the new site.
+const RETIRED = new Set(["/workplace-policy", "/offers/zero-dollar-website", "/ai-growth-audit", "/resources.html"]);
 
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     const path = url.pathname.replace(/\/+$/, "") || "/";
+    if (RETIRED.has(path)) return Response.redirect(new URL("/", url), 302);
+    if (/^\/services\/[^/]+$/.test(path)) return Response.redirect(new URL("/services", url), 302);
     let target = null;
     if (STUDIO.has(path)) target = "/index.html";
-    else if (RESOURCES.has(path) || /^\/services\/[^/]+$/.test(path)) target = "/resources.html";
+    else if (PAGES.has(path)) target = path + "/index.html";
 
     let res;
     if (target) {
       const u = new URL(target, url);
       res = await env.ASSETS.fetch(new Request(u, request));
-      // index.html / resources.html can redirect to the clean URL; follow it internally
+      // index.html and the page folders can redirect to the clean URL; follow it internally
       if (res.status >= 300 && res.status < 400) {
         res = await env.ASSETS.fetch(new Request(new URL(res.headers.get("Location"), url), request));
       }

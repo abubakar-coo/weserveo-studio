@@ -46,31 +46,15 @@
     },
     {
       "source": "/privacy-policy",
-      "destination": "/resources.html"
+      "destination": "/privacy-policy/index.html"
     },
     {
       "source": "/terms-of-service",
-      "destination": "/resources.html"
-    },
-    {
-      "source": "/workplace-policy",
-      "destination": "/resources.html"
-    },
-    {
-      "source": "/offers/zero-dollar-website",
-      "destination": "/resources.html"
-    },
-    {
-      "source": "/ai-growth-audit",
-      "destination": "/resources.html"
+      "destination": "/terms-of-service/index.html"
     },
     {
       "source": "/faq",
-      "destination": "/resources.html"
-    },
-    {
-      "source": "/services/:slug",
-      "destination": "/resources.html"
+      "destination": "/faq/index.html"
     }
   ],
   "headers": [
@@ -86,6 +70,33 @@
           "value": "strict-origin-when-cross-origin"
         }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/workplace-policy",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/offers/zero-dollar-website",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/ai-growth-audit",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/services/:slug",
+      "destination": "/services",
+      "permanent": false
+    },
+    {
+      "source": "/resources.html",
+      "destination": "/",
+      "permanent": false
     }
   ]
 }

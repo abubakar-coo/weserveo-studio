@@ -1,1 +1,0 @@
-import{j as s}from"./query-vendor-DSgiLV_D.js";import{N as r,S as e,F as t}from"./index-CyC-r1eQ.js";import"./lucide-icons-RDu2OsqH.js";import"./react-vendor-BRDBuQ2i.js";import"./ui-vendor-Db5QwYw4.js";const c=()=>s.jsxs("div",{className:"min-h-screen pt-20",children:[s.jsx(r,{}),s.jsx("div",{className:"pt-16 pb-20",children:s.jsx(e,{})}),s.jsx(t,{})]});export{c as default};
