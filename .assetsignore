@@ -1,0 +1,10 @@
+.git
+.gitignore
+.vercelignore
+vercel.json
+wrangler.jsonc
+worker.js
+.wrangler
+node_modules
+.assetsignore
+.DS_Store

@@ -1,0 +1,11 @@
+{
+  "name": "weserveo",
+  "main": "worker.js",
+  "account_id": "bcd5731e73f88f3aa066bb655eee944f",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": true, "not_found_handling": "404-page" },
+  "routes": [
+    { "pattern": "weserveo.com", "custom_domain": true },
+    { "pattern": "www.weserveo.com", "custom_domain": true }
+  ]
+}
